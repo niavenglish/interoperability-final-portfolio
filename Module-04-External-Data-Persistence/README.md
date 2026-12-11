@@ -1,15 +1,9 @@
-# Module 4: External Data and Persistence
-
-## Overview
-This module focused on retrieving information from external APIs and implementing data persistence through multiple storage methods.
-
-## Key Concepts
-- Asynchronous API requests
-- External data retrieval
-- Data validation
-- SQLite databases
-- JSON Lines storage
-- Data integrity and auditability
+# REST GUI API Assignment
 
 ## Reflection
-This module helped me understand the importance of maintaining accurate and reliable data. Working with SQLite and JSON Lines also introduced me to how different storage methods can support data management and auditability within enterprise systems.
+
+For this assignment, I created a simple purchase form using Python, Tkinter, and Flask. I started by setting up the Flask API to receive purchase information. Then, I created a graphical user interface where users could enter a product ID, description, customer name, email address, and price. I also added a checkbox to identify whether the purchase was online or in-store.
+
+One part I found interesting was how the GUI and Flask API could communicate with each other using JSON. I also learned how to validate information before submitting it.
+
+As I worked through the assignment, I became more familiar with creating form controls and connecting a front end to a back end. This helped me better understand the technical layer of interoperability. Moving forward, I would like to learn more about storing submitted information in a database.
