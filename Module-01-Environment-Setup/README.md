@@ -1,28 +1,40 @@
-# Module 1: Environment Setup
+# INFOU762-01
 
-## Overview
+**Student:** Nia Victoria English  
+**GitHub Username:** niavenglish  
+**Course:** Interoperability 762-01
 
-This module focused on setting up the development environment and becoming familiar with the tools needed to complete assignments throughout the Interoperability course.
+## Assignment Overview
 
-## Key Concepts
+The purpose of this assignment is to set up the tools needed for Python programming and future interoperability projects. This includes creating a GitHub repository, installing Anaconda and Jupyter Notebook, and configuring VS Code to run Python.
 
-- Development environment configuration
-- Python installation and setup
-- GitHub repository management
-- Jupyter Notebook
-- Integrated development environments
-- Introduction to interoperability
+## Tools Installed
 
-## Technologies and Tools
+### 1. GitHub
+Created a GitHub repository to document my coursework and programming projects.
 
-- Python
-- Anaconda
-- Jupyter Notebook
-- Visual Studio Code
-- GitHub
+![GitHub Screenshot](screenshots/01-GitHub.png)
 
-## Reflection
+### 2. Anaconda
+Installed Anaconda to manage Python and development environments.
 
-This module helped me establish the development environment I would use throughout the semester. It also allowed me to become more familiar with the different tools and resources needed to develop, test, and document my assignments.
+![Anaconda Screenshot](screenshots/02-Anaconda.png)
 
-Setting up these tools provided a foundation for the more advanced programming, API development, and system integration assignments completed throughout the course.
+### 3. Jupyter Notebook
+Installed and tested Jupyter Notebook by running a simple Python program.
+
+![Jupyter Screenshot](screenshots/03-JupyterNotebook.png)
+
+### 4. Visual Studio Code
+Installed Visual Studio Code as my code editor.
+
+![VS Code Screenshot](screenshots/04-VSCode.png)
+
+### 5. Python Configuration in VS Code
+Installed the Microsoft Python extension, selected a Python interpreter, and successfully ran a Python program.
+
+![Python Configuration Screenshot](screenshots/05-VSCode-Python.png)
+
+## Conclusion
+
+I successfully set up the development tools required for this course.
