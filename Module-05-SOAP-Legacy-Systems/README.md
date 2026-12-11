@@ -1,15 +1,9 @@
-# Module 5: SOAP and Legacy Systems
-
-## Overview
-This module introduced SOAP-based web services and their role in system interoperability.
-
-## Key Concepts
-- SOAP web services
-- WSDL definitions
-- XML data exchange
-- Service contracts
-- Data validation and fault handling
-- REST and SOAP integration
+# SOAP API Public Fetch Assignment
 
 ## Reflection
-This module helped me understand the differences between REST and SOAP and why organizations may continue to use both architectures. I also gained a better understanding of how structured service contracts support reliable communication between systems.
+
+For this assignment, I worked on creating a SOAP client using Python, Flask, and Zeep. I started by setting up my project in Visual Studio Code and connecting it to a public SOAP web service using its WSDL. I then created GET and POST endpoints that allow users to enter numbers and receive a calculation result.
+
+One thing I found interesting was how SOAP uses XML to exchange information, but Zeep can convert the response into a Python value that is easier to work with. I also added validation to make sure the numbers entered were within the required range. If someone enters an invalid number, the application displays a custom error message.
+
+This assignment helped me better understand the differences between SOAP and REST APIs, especially how SOAP uses a defined service contract. Moving forward, I would like to learn more about handling SOAP faults and integrating SOAP services with other applications.
