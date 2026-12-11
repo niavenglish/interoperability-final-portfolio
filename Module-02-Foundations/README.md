@@ -1,25 +1,49 @@
-# Module 2: Foundations
+# Flask API Assignment
 
-## Overview
+This is my basic Flask app for the Python/API assignment. It has two endpoints, `/hello` (GET) and `/sum` (POST), plus tests for both using pytest.
 
-This module introduced the foundations of Python programming and application development using Flask. The assignments focused on handling user input, validating data, and implementing error handling to improve application reliability.
+## What it does
 
-## Key Concepts
+- `GET /hello` sends back a JSON greeting. If you add `?name=Nia` it says hello to Nia, otherwise it says hello to World.
+- `POST /sum` takes a JSON list of numbers and returns the total. If the input is bad (missing field, not a list, non-numbers, or invalid JSON) it returns a 400 error with a message.
 
-- Python programming fundamentals
-- User input and validation
-- Error handling
-- Flask application development
-- Basic client-server communication
+## Setup
 
-## Technologies Used
+I'm on Windows, so these are the Windows commands. On Mac/Linux use `source venv/bin/activate` to activate instead.
 
-- Python
-- Flask
-- Visual Studio Code
+```
+python -m venv venv
+venv\Scripts\activate
+pip install --upgrade pip
+pip install Flask pytest
+```
 
-## Reflection
+## Running the server
 
-This module helped me understand the importance of validating user input and handling errors when developing applications. I learned that creating a reliable application involves more than writing code that works. It also involves considering how users interact with the application and how the system responds when incorrect information is entered.
+```
+python app.py
+```
 
-These concepts provided a foundation for the more advanced API development and system integration assignments completed throughout the course.
+The server starts on http://127.0.0.1:5000. When I opened `/hello` in my browser it worked and the terminal showed `GET /hello` with a 200.
+
+To test `/sum` I used PowerShell in a second window:
+
+```
+Invoke-RestMethod -Uri http://127.0.0.1:5000/sum -Method Post -ContentType "application/json" -Body '{"numbers": [1,2,3]}'
+```
+
+That returned a sum of 6. When I sent `{"values": [1,2]}` (no `numbers` field) I got a 400, and I got a 400 again with `{"numbers": [1,"two"]}`.
+
+## Running the tests
+
+```
+pytest test_app.py
+```
+
+All 7 tests passed. They cover `/hello` with and without a name, `/sum` with valid numbers, and `/sum` with a missing field, a non-list value, a non-numeric item, and invalid JSON (all of those should give a 400).
+
+## Files
+
+- `app.py` - the Flask app
+- `test_app.py` - the pytest tests
+- `README.md` - this file
